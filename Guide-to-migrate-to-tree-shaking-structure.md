@@ -2,7 +2,7 @@
 We used to import all our components from the root index file. There was no way for bundlers (vite) to tree shake unused code. This led to larger bundle sizes and performance issues.
 
 ### Available imports / sub-paths
-- `frappe-ui` - Most commonly used components, composables & utilities.
+- `frappe-ui` - Most commonly used components, composables, types & utilities.
 - `frappe-ui/frappe` - All components, composables & utilities related to Frappe Apps.
 - `frappe-ui/icons` - All icons exported from Frappe UI, can be found here.
 
