@@ -1,5 +1,5 @@
 ### Overview
-We used to import all our components from the root index file. There was no way for bundlers (vite) to tree shake unused code. This led to larger bundle sizes and performance issues.
+We used to import all our components from the root index file. There was no way for bundlers (vite) to tree shake unused code. This led to larger bundle sizes and performance issues. [PR](https://github.com/frappe/frappe-ui/pull/445)
 
 ### Available imports / sub-paths
 - `frappe-ui` - Most commonly used components, composables, types & utilities.
