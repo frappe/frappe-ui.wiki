@@ -59,11 +59,12 @@ Drive | ~3000 KBs | ~1200 KBs | ~3x
 **Production site testing:**
 
 **Before**
-<img width="2936" height="146" alt="image" src="https://github.com/user-attachments/assets/dfc831a6-bec1-4c6d-b79e-133d0b38041a" />
+<img width="1469" height="73" alt="image" src="https://github.com/user-attachments/assets/7b459cf2-3fb8-418e-bde6-9fc635d7af8a" />
+
 
 
 **After**
-<img width="2936" height="146" alt="image" src="https://github.com/user-attachments/assets/f6906f2f-f775-4599-9b07-12ee9d3f042d" />
+<img width="1469" height="73" alt="image" src="https://github.com/user-attachments/assets/4473fc4b-9b20-4a57-b6ac-0dc5be53ea97" />
 
 
 793 KBs to 227 KBs
