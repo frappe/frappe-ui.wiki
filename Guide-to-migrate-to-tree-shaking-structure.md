@@ -65,3 +65,6 @@ Drive | ~3000 KBs | ~1200 KBs | ~3x
 **After**
 <img width="2936" height="146" alt="image" src="https://github.com/user-attachments/assets/f6906f2f-f775-4599-9b07-12ee9d3f042d" />
 
+
+793 KBs to 227 KBs
+ ~2.5x reduction in bundle size
