@@ -17,9 +17,14 @@ We used to import all our components from the root index file. There was no way 
 ### Migration steps
 1. Change imports like
 > `import Badge from "frappe-ui/src/components/Badge/Badge.vue"`
->  to
+ to
 > `import { Badge } from "frappe-ui"`
+
 Most of the nested imports will be covered like this. If by chance some file / function is missed, please raise an issue or add that file into root `index.ts` file.
+
+Checkout this [section](#changes-to-make) to see the changed imports.
+
+
 
 2. Import all icons from `frappe-ui/icons`
 
@@ -69,3 +74,69 @@ Drive | ~3000 KBs | ~1200 KBs | ~3x
 
 793 KBs to 227 KBs
  ~2.5x reduction in bundle size
+
+
+### Changes to make
+
+**1. Components**
+- import LoadingIndicator from "frappe-ui/src/components/LoadingIndicator.vue"
+  → import { LoadingIndicator } from 'frappe-ui'
+
+- import Input from "frappe-ui/src/components/Input.vue"
+  → import { Input } from 'frappe-ui'
+
+- import Popover from 'frappe-ui/src/components/Popover.vue'
+  → import { Popover } from 'frappe-ui'
+
+- import ConfirmDialog from 'frappe-ui/src/components/ConfirmDialog.vue'
+  → import { ConfirmDialog } from 'frappe-ui'
+
+- import TextInput from 'frappe-ui/src/components/TextInput/TextInput.vue'
+  → import { TextInput } from 'frappe-ui'
+
+- import DatePicker from 'frappe-ui/src/components/DatePicker/DatePicker.vue'
+  → import { DatePicker } from 'frappe-ui'
+
+- import FormLabel from "frappe-ui/src/components/FormLabel.vue"
+  → import { FormLabel } from 'frappe-ui'
+
+
+
+**2. Utils**
+- import { useDoctype } from 'frappe-ui/src/data-fetching'
+  → import { useDoctype } from 'frappe-ui'
+
+- import { useNewDoc } from 'frappe-ui/src/data-fetching'
+  → import { useNewDoc } from 'frappe-ui'
+
+- import { useFileUpload } from 'frappe-ui/src/utils/useFileUpload'
+  → import { useFileUpload } from 'frappe-ui'
+
+- import { useCall } from 'frappe-ui/src/data-fetching'
+  → import { useCall } from 'frappe-ui'
+
+- import FileUploadHandler from 'frappe-ui/src/utils/fileUploadHandler'
+  → import { FileUploadHandler } from 'frappe-ui'
+
+
+
+**3. Types**
+- import { UseListOptions } from 'frappe-ui/src/data-fetching/useList/types'
+  → import { UseListOptions } from 'frappe-ui'
+
+- import type { OrderBy } from 'frappe-ui/src/data-fetching/useList/types'
+  → import type { OrderBy } from 'frappe-ui'
+
+- import { ImageExtension } from 'frappe-ui/src/components/TextEditor/extensions/image'
+  → import { ImageExtension } from 'frappe-ui'
+
+
+
+**4. Icons**
+- import CircleCheck from 'frappe-ui/src/icons/CircleCheck.vue'
+  → import { CircleCheckIcon } from 'frappe-ui/icons'
+
+- import HelpIcon from "frappe-ui/frappe/Icons/HelpIcon.vue"
+  → import { HelpIcon } from "frappe-ui/icons"
+
+
